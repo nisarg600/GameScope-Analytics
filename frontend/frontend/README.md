@@ -1,16 +1,110 @@
-# React + Vite
+# 🎮 GameScope Analytics — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+This is the frontend application of **GameScope Analytics**, a Video Game Sales Intelligence Platform built using React and Vite.
 
-Currently, two official plugins are available:
+The frontend provides an interactive dark-themed dashboard to explore video game sales, analyze trends, compare regional performance, and use machine learning predictions.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Tech Stack
 
-## React Compiler
+- **React** — Component-based UI
+- **Vite** — Frontend development and build tool
+- **JavaScript** — Application logic
+- **CSS3** — Styling and responsive layouts
+- **Lucide React** — Icons
+- **FastAPI** — Backend API integration
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the Oxlint configuration
+- Interactive analytics dashboard
+- Games Explorer with filtering
+- Yearly and genre-wise sales analysis
+- Top-selling games
+- Regional sales comparison
+- Advanced Analytics
+- ML Sales Prediction interface
+- Dark-themed user interface
+- Live data fetched from the FastAPI backend
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 📂 Folder Structure
+
+```text
+frontend/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+├── package-lock.json
+└── vite.config.js
+```
+
+## ⚙️ Installation
+
+Make sure Node.js and npm are installed.
+
+### 1. Install dependencies
+
+From the frontend application directory:
+
+```bash
+npm install
+```
+
+### 2. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the application:
+
+```text
+http://localhost:5173
+```
+
+### 3. Build for production
+
+```bash
+npm run build
+```
+
+### 4. Preview production build
+
+```bash
+npm run preview
+```
+
+## 🔗 Backend Connection
+
+The frontend communicates with the FastAPI backend.
+
+Default API URL:
+
+```text
+http://127.0.0.1:8000
+```
+
+Make sure the backend server is running before using the dashboard.
+
+Backend API documentation:
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+## 👨‍💻 Developer
+
+**Nisarg Pawar**
+
+- GitHub: [nisarg600](https://github.com/nisarg600)
+- Main Project: [GameScope Analytics](https://github.com/nisarg600/GameScope-Analytics)
+
+---
+
+Part of the GameScope Analytics full-stack project.
+
+© 2026 GameScope Analytics
